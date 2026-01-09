@@ -12,7 +12,7 @@ A robust, Dockerized payment gateway simulation that supports Merchant Onboardin
 ## 🏗️ Architecture Overview
 This system is composed of four Docker containers communicating via a private network:
 
-![Architecture Diagram](./assets/architecture_diagram.png)
+![Architecture Diagram](./assests/architecture_diagram.png)
 
 * **Frontend (Dashboard - Port 3000):** React-based interface for merchants to track sales.
 * **Frontend (Checkout - Port 3001):** Public-facing React page for customers to complete payments.
